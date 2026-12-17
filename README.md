@@ -17,7 +17,7 @@ A análise crítica (as 5 perguntas da comparação LTN × LBM e os traces) est�
 
 **Bônus 9x9:** código, benchmark e resultados em [`sudoku_9x9/README.md`](sudoku_9x9/README.md).
 
-Relatório no formato SBC (bônus +5): [`relatorio.pdf`](relatorio.pdf) — fonte LaTeX em [`relatorio/`](relatorio/)
+Relatório no formato SBC (bônus +5): [`relatorio.pdf`](relatorio.pdf)
 
 ---
 
