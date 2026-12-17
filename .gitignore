@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+out.csv
+*.pdf
+!ENUNCIADO.pdf
+!relatorio.pdf
+*.aux
+*.log
+*.bbl
+*.blg
