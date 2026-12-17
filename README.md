@@ -15,6 +15,8 @@ x[r,c,k], 448 cláusulas R1–R4 + uma por pista):
 A análise crítica (as 5 perguntas da comparação LTN × LBM e os traces) está em
 [`docs/ANALISE.md`](docs/ANALISE.md).
 
+**Bônus 9x9:** código, benchmark e resultados em [`sudoku_9x9/README.md`](sudoku_9x9/README.md).
+
 ---
 
 ## Instalação
